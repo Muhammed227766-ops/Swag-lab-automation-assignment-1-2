@@ -12,6 +12,8 @@
 
             <class name="tests.InventoryTest"/>
 
+            <class name="tests.CartTest"/>
+
         </classes>
 
     </test>

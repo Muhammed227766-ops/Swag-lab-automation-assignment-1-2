@@ -20,5 +20,17 @@
   "inventory": {
     "expectedTitle": "Swag Labs",
     "expectedProductCount": 6
+  },
+
+  "cartProducts": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bolt T-Shirt",
+    "Sauce Labs Onesie"
+  ],
+
+  "checkoutInformation": {
+    "firstName": "Mohamed",
+    "lastName": "Abdlhamid",
+    "postalCode": "12345"
   }
 }
