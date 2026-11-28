@@ -1,0 +1,24 @@
+{
+  "validLogin": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expectedUrl": "/inventory.html"
+  },
+
+  "invalidLogin": {
+    "username": "wrong_user",
+    "password": "wrong_password",
+    "expectedError": "Username and password do not match"
+  },
+
+  "loginWithoutPassword": {
+    "username": "standard_user",
+    "password": "",
+    "expectedError": "Password is required"
+  },
+
+  "inventory": {
+    "expectedTitle": "Swag Labs",
+    "expectedProductCount": 6
+  }
+}
